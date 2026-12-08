@@ -1,0 +1,9 @@
+/* Tailwind v4 — single import, no config file needed */
+@import "tailwindcss";
+
+/* Custom theme tokens (optional) */
+@theme {
+  --color-dekutes-primary: #0f172a;
+  --color-dekutes-accent: #16a34a;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
