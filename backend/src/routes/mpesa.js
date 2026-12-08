@@ -75,7 +75,7 @@ router.post('/stk-push', requireAuth, async (req, res) => {
 
 // POST /api/mpesa/callback — Safaricom calls this when the customer finishes
 // entering their PIN. Public route (no auth) because Safaricom has no JWT.
-router.post('/callback', async (req, res) => {
+router.post('/payment-result', async (req, res) => {
   const stk = req.body?.Body?.stkCallback;
   if (!stk) return res.json({ ok: true });
 
